@@ -2,7 +2,7 @@
 
 Welcome to the repository for the JC2432W328 microcontroller board. This repository contains all the documentation related to the JC2432W328 board equipped with the ST7789 display controller.
 
-<img src="https://github.com/maxpill/JC2432W328/blob/main/JC2432W328.jpg" width="50%" height="50%">
+![](./docs/JC2432W328.jpg)
 
 ### Overview
 
